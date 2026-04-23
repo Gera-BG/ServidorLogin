@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Cliente/Cliente.csproj" />
+  <Project Path="LoginClienteServidor/LoginClienteServidor.csproj" />
+</Solution>

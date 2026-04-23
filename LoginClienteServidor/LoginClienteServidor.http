@@ -1,0 +1,6 @@
+@LoginClienteServidor_HostAddress = http://localhost:5012
+
+GET {{LoginClienteServidor_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
